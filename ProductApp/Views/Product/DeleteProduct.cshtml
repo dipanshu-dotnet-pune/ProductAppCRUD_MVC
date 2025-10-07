@@ -1,0 +1,14 @@
+﻿<h2>Delete Product</h2>
+
+<form method="post">
+    <label>Product ID:</label>
+    <input type="number" name="id" required />
+    <button type="submit">Delete</button>
+</form>
+
+@if (ViewBag.Message != null)
+{
+    <p>@ViewBag.Message</p>
+}
+
+<a asp-action="Index">Back to Home</a>
